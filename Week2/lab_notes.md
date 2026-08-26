@@ -1,20 +1,11 @@
 # Week 2 - Windows & Ubuntu Server Installation
 
-## Windows VM
-- Created a new Windows VM in VirtualBox.
-- Allocated the required RAM and CPU.
-- Created the virtual hard disk.
-- Attached the Windows ISO.
-- Installed Windows.
-- Configured the network.
-- Successfully logged in.
-
 ## Ubuntu Server VM
 - Created a new VM named Ubuntu_Server.
 - Set the OS type to Linux and Ubuntu (64-bit).
 - Allocated 2048 MB RAM and 2 CPU cores.
 - Created a 30 GB dynamically allocated VDI.
-- Attached the ubuntu-22.04-live-server-amd64.iso.
+- Attached the ubuntu-26.04-live-server-amd64.iso.
 - Installed Ubuntu Server.
 - Configured the user account.
 - Installed OpenSSH Server.
